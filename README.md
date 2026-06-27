@@ -1,4 +1,4 @@
-# Sudoku Solver — AC-3 + Backtracking
+# Sudoku Solver (AC-3 + Backtracking)
 
 A command-line Sudoku solver built in Python that uses **AC-3 (Arc Consistency 3)** constraint propagation combined with **backtracking search** to solve any valid 9x9 Sudoku puzzle efficiently.
 
